@@ -15,3 +15,7 @@ def calculate_running_cost(fuel_type, annual_km):
         'annual_cost' : round(annual_cost, 2),
         'estimated_savings' : round(annual_cost -ev_annual_cost, 2)
     }
+
+
+
+    
